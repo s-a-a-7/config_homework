@@ -1,0 +1,42 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === Виртуальные окружения ===
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# === Артефакты ANTLR ===
+# Сгенерированные .interp и .tokens (служебные, не нужны в git)
+*.interp
+*.tokens
+
+# === Бинарные файлы (правило Г2) ===
+# ANTLR JAR — бинарник, скачивается отдельно (см. README)
+*.jar
+
+# === Результаты работы программы ===
+# YAML-файлы, созданные при запуске (правило Г3/Г4)
+output/
+*.yaml
+
+# === IDE и редакторы ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === ОС ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Прочее ===
+*.log
+.coverage
+htmlcov/
